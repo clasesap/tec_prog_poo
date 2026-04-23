@@ -2,8 +2,9 @@ public class Estudiante {
     private int codigo;
     private String nombre;    
     private double nota;
+    public static int totalEstudiantes;
 
-    public Estudiantes() {}
+    public Estudiantes() { }
 
     public int getCodigo() {
         return codigo;
@@ -15,7 +16,6 @@ public class Estudiante {
         setNota(_nota);
     }
 
-    www
 
     public void setCodigo(int codigo) {
         this.codigo = codigo;
@@ -35,6 +35,14 @@ public class Estudiante {
 
     public void setNota(double nota) {
         this.nota = nota;
+    }
+
+    public static int getTotalEstudiantes(){
+        return totalEstudiantes;
+    }
+    // Muestra información del estudiante
+    public void mostrarInfo() {
+        System.out.println("Estudiante: " + nombre + " | Nota: " + nota);
     }
 
 }
