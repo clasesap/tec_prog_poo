@@ -2,7 +2,7 @@ public class Estudiante {
     private int codigo;
     private String nombre;    
     private double nota;
-    public static int totalEstudiantes;
+    private static int totalEstudiantes;
 
     public Estudiante() { }
 
@@ -19,6 +19,7 @@ public class Estudiante {
 
     public void setCodigo(int codigo) {
         this.codigo = codigo;
+        totalEstudiantes+=1;
     }
 
     public String getNombre() {
