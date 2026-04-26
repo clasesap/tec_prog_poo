@@ -4,13 +4,13 @@ public class Estudiante {
     private double nota;
     public static int totalEstudiantes;
 
-    public Estudiantes() { }
+    public Estudiante() { }
 
     public int getCodigo() {
         return codigo;
     }
 
-    public Estudiante(String _nombre, int _codigo, double _nota) {
+    public Estudiante( int _codigo, String _nombre, double _nota) {
         setCodigo(_codigo);
         setNombre(_nombre);
         setNota(_nota);
